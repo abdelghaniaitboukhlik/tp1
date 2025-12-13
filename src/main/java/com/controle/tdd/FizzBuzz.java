@@ -1,7 +1,7 @@
 package com.controle.tdd;
 
 public class FizzBuzz {
-    public static  String stringde(int nbre){
+    public static String stringde(int nbre){
         String S ;
         if(nbre % 3 == 0  && nbre % 5 != 0){
              S ="Fizz";
