@@ -1,9 +1,9 @@
 package deplacement;
 
 public class Personnage {
-    String orientation ;
+    String orientation;
     Personnage(){
-        this.orientation = "nord" ;
+        this.orientation = "nord";
     }
         public String tourner(int fois){
             if(fois % 4 == 0){
